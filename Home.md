@@ -1,24 +1,6 @@
 ### 自定义样API及回调设计
 
-#### 1.支持修改的样式
-需求：
-1.用户自定义那些频道
-2.用户可订阅作者
-3.开发者设置广告
-4.内容列表显示广告标签
-5.设置搜索热词
-6.自定义状态拦颜色
-7.用户行为支持回调，提供文章的基本摘要信息
-
-Android/IOS 端认领的需求：
-1.开发者设置广告
-2.内容列表显示广告标签
-3.自定义状态拦颜色
-7.用户行为支持回调，提供文章的基本摘要信息
-
-----
-
-#### 2.结构设计
+#### 1.结构设计
 对外提供自定义样式`Api`方式及回调设计：
 `SDK` 中一共包含三个页面：首页（`IndexFragment`）、搜索页（`SearNewsActivity`）、新闻详情页（`ReadNewsActivity`）。
 
@@ -63,14 +45,14 @@ public class MyReadNewsActivityListener implements ReadNewsActivityListener {
 
 ---
 
-#### 3.修改样式 API 设计
+#### 2.修改样式 API 设计
 面向接口开发，所有提供的`api`都封装到接口类中。
 
 注意修改颜色参数设置：
 ```
 getResources().getColor(R.color.tpp_color_red)
 ```
-##### 3.1 新闻首页（NewsView）
+##### 2.1 新闻首页（NewsView）
 自定义样式对外提供 Api 设计：以原生控件中api命名规范为标准
 ``` java
 public interface NewsView {
@@ -101,7 +83,7 @@ public interface NewsView {
 }
 ```
 
-##### 3.2 新闻详情页（ReadNewsView）
+##### 2.2 新闻详情页（ReadNewsView）
 ``` java
 /**
  * 修改新闻详情页的接口类.
@@ -121,7 +103,7 @@ public interface ReadNewsView {
 
 ```
 
-##### 3.3 搜索页面（SearchNewsView）
+##### 2.3 搜索页面（SearchNewsView）
 ``` java
 public interface SearchNewsView {
   void setToolBarNavigationIcon(int resId);//设置导航栏返回图标
@@ -132,8 +114,8 @@ public interface SearchNewsView {
 
 -----
 
-#### 4.回调设计
-##### 4.1 新闻首页回调信息
+#### 3.回调设计
+##### 3.1 新闻首页回调信息
 ``` java
 /**
  * Description：新闻首页回调信息
@@ -152,7 +134,7 @@ public interface NewsFragmentListener {
 }
 ```
 
-##### 4.2 新闻阅读页回调信息
+##### 3.2 新闻阅读页回调信息
 ``` java
 /**
  * Description：新闻详情页中监听
@@ -193,7 +175,7 @@ public interface ReadNewsActivityListener {
 }
 ```
 
-##### 4.3 新闻搜索页回调信息
+##### 3.3 新闻搜索页回调信息
 ```
 public interface SearchNewsActivityListener {
   void getSearchNewsView(Activity activity, SearchNewsView view);
@@ -220,7 +202,7 @@ public interface SearchNewsActivityListener {
 
 -----
 
-#### 5.SDK对外提供的全局Api
+#### 4.SDK对外提供的全局Api
 这里封装了一些全局性的`API`行为，例如登录、注销、设置日夜间模式等等。
 
 ```
@@ -265,7 +247,7 @@ BotBrain.getInstance().login();
 
 -----
 
-#### 6.自定义刷新样式
+#### 5.自定义刷新样式
 为了提供更好的体验，`SDK`中的刷新模块采用了开源库`SmartRefreshLayout`。
 
 `SDK`中提供回调方法，将`RefreshLayout`控件返回。调用`SDK`开发人员
