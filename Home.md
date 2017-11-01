@@ -191,6 +191,7 @@ public interface SearchNewsActivityListener {
 ```
 
 回调返回的`json`中字段意义
+
 | 键          | 含义     | 备注 |
 | -----       | ------  | ---- |
 | articleId   | 文章Id   | - |
@@ -198,6 +199,7 @@ public interface SearchNewsActivityListener {
 | title       | 文章标题 | - |
 | thumb       | 缩略图   | 可空 |
 | url         | 文章地址 | - |
+
 
 
 -----
