@@ -6,7 +6,7 @@
 - [设置 Application]()
 - [设置 Activity]()
 
-[评论和收藏](https://github.com/BotBrain/botbrain_feed_sdk_android/wiki/%E8%AF%84%E8%AE%BA%E5%92%8C%E6%94%B6%E8%97%8F#%E5%85%B7%E4%BD%93%E5%AE%9E%E7%8E%B0)
+[评论和收藏](https://github.com/BotBrain/botbrain_feed_sdk_android/wiki/%E8%AF%84%E8%AE%BA%E5%92%8C%E6%94%B6%E8%97%8F)
 
 [分享功能]()
 
