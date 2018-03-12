@@ -8,7 +8,7 @@
 
 [评论和收藏](https://github.com/BotBrain/botbrain_feed_sdk_android/wiki/%E8%AF%84%E8%AE%BA%E5%92%8C%E6%94%B6%E8%97%8F)
 
-[分享功能]()
+[分享功能](https://github.com/BotBrain/botbrain_feed_sdk_android/wiki/%E5%88%86%E4%BA%AB%E5%8A%9F%E8%83%BD)
 
 [自定义UI](https://github.com/BotBrain/botbrain_feed_sdk_android/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89UI)
 - [自定义新闻列表页]()
