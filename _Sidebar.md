@@ -1,4 +1,4 @@
-[首页]()
+[首页](https://github.com/BotBrain/botbrain_feed_sdk_android/wiki/QuickStart)
 
 [QuickStart](https://github.com/BotBrain/botbrain_feed_sdk_android/wiki/QuickStart)
 - [gradle 引用]()
