@@ -1,6 +1,6 @@
 [首页]()
 
-[QuickStart](https://github.com/BotBrain/botbrain_feed_sdk_android/wiki/QuickStart#1%E6%B7%BB%E5%8A%A0gradle%E5%BC%95%E7%94%A8)
+[QuickStart](https://github.com/BotBrain/botbrain_feed_sdk_android/wiki/QuickStart)
 - [gradle 引用]()
 - [设置 Manifest]()
 - [设置 Application]()
