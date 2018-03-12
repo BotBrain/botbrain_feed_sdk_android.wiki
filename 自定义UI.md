@@ -1,14 +1,19 @@
-`SDK`中对外提供的界面修改`API`都封装在以下接口中：
+#### `SDK`中对外提供的界面修改`API`都封装在以下接口中：
+
 1.新闻列表（NewsView）；
+
 2.新闻详情页（NewsDetailView）；
 
-对应的监听器接口
+
+#### 对应的监听器接口
+
 1.新闻列表（NewsFragmentListener）；
+
 2.新闻详情页（ReadNewsActivityListener）；
 
 具体开放的`API`可以自行查看对应的接口类；
 
-调用详情页提供的API为示例，如下：
+#### 调用详情页提供的API为示例，如下：
 
 1.创建监听类并实现ReadNewsActivityListener接口；
 ``` java
